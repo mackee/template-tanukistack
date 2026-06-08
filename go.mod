@@ -14,7 +14,7 @@ require (
 	github.com/alecthomas/kong v1.15.0
 	github.com/carlmjohnson/errorx v0.23.2
 	github.com/google/go-cmp v0.7.0
-	github.com/jackc/pgx/v5 v5.9.2
+	github.com/jackc/pgx/v5 v5.10.0
 	github.com/mackee/go-genddl v0.0.0-20250714062348-8a4891bb01ff
 	github.com/mackee/go-sqlla/v2 v2.99.0-rc5
 	github.com/mackee/tanukirpc v0.9.0
